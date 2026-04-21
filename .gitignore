@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.db
+browser_data/
+resume/
+*.pdf
+.claude/
